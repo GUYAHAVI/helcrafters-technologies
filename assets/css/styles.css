@@ -1075,6 +1075,43 @@ main,
 .form-status.ok { color: var(--cyan); }
 .form-status.err { color: #ff8a8a; }
 
+.socials {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.6rem;
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(19, 232, 233, 0.06);
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.socials a:hover {
+  transform: translateY(-3px);
+  border-color: var(--cyan);
+  box-shadow: 0 0 18px rgba(19, 232, 233, 0.4);
+}
+
+.socials svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--cyan);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.footer .socials {
+  margin-top: 1rem;
+}
+
 /* Footer */
 .footer {
   border-top: 1px solid var(--line);
