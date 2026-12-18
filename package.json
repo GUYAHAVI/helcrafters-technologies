@@ -1,0 +1,14 @@
+{
+  "name": "helcrafters-technology-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Helcrafters Technology Solutions",
+  "scripts": {
+    "build": "esbuild src/scene.js --bundle --minify --format=esm --target=es2019 --legal-comments=none --outfile=assets/js/scene.js",
+    "dev": "npx serve ."
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "0.187.0"
+  }
+}
