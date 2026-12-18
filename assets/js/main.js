@@ -40,8 +40,10 @@
   /* ---------- Mobile menu ---------- */
   var toggle = document.getElementById("navToggle");
   var links = document.getElementById("navLinks");
+  var backdrop = document.getElementById("navBackdrop");
   function setMenu(open) {
     links.classList.toggle("open", open);
+    if (backdrop) backdrop.classList.toggle("open", open);
     toggle.setAttribute("aria-expanded", String(open));
     toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     document.body.classList.toggle("menu-open", open);
@@ -49,6 +51,7 @@
   toggle.addEventListener("click", function () {
     setMenu(!links.classList.contains("open"));
   });
+  if (backdrop) backdrop.addEventListener("click", function () { setMenu(false); });
   links.addEventListener("click", function (e) {
     if (e.target.closest("a")) setMenu(false);
   });
